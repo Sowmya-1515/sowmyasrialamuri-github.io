@@ -14,7 +14,7 @@
   const modalTags=document.getElementById("modalTags");
 
   // Resume-based social handle (edit to your exact URL if needed)
-  const linkedinUrl="https://www.linkedin.com";
+  const linkedinUrl="https://www.linkedin.com/in/sowmyasrialamuri";
   const linkedinLink=document.getElementById("linkedinLink");
   const linkedinLink2=document.getElementById("linkedinLink2");
   if(linkedinLink)linkedinLink.href=linkedinUrl;
