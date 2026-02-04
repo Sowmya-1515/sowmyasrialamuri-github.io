@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sowmya Sri Alamuri | Portfolio</title>
+  <meta name="description" content="Portfolio of Sowmya Sri Alamuri — AI/ML + VLSI | FPGA | Python | Verilog." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__dot"></span>
+        <span class="brand__text">Sowmya Sri Alamuri</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggleLines" aria-hidden="true"></span>
+          <span class="sr-only">Toggle menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#education">Education</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+        <a class="btn btn--primary" href="#contact">Hire / Collaborate</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="badge">AI/ML • VLSI • FPGA • Python • Verilog</p>
+          <h1>
+            Building reliable systems at the intersection of
+            <span class="accent">AI</span> and <span class="accent">semiconductors</span>.
+          </h1>
+          <p class="lead">
+            Detail-oriented engineering graduate specializing in Artificial Intelligence, Machine Learning, and VLSI systems,
+            with hands-on experience in FPGA design, hardware simulation, and Python-based systems.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">View Projects</a>
+            <a class="btn btn--secondary" href="#experience">See Experience</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="metaItem">
+              <span class="metaLabel">Location</span>
+              <span class="metaValue">Visakhapatnam, India</span>
+            </div>
+            <div class="metaItem">
+              <span class="metaLabel">Focus</span>
+              <span class="metaValue">FPGA • Control Systems • ML</span>
+            </div>
+            <div class="metaItem">
+              <span class="metaLabel">Open to</span>
+              <span class="metaValue">Internships • Entry-level Roles</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card" aria-label="Profile summary">
+          <div class="profileCard">
+            <div class="profileCard__top">
+              <div class="avatar" aria-hidden="true">SA</div>
+              <div>
+                <p class="profileCard__name">Sowmya Sri Alamuri</p>
+                <p class="profileCard__role">ECE (AI/ML & VLSI)</p>
+              </div>
+            </div>
+
+            <div class="profileCard__stats">
+              <div class="stat">
+                <p class="stat__num">3+</p>
+                <p class="stat__label">Core Projects</p>
+              </div>
+              <div class="stat">
+                <p class="stat__num">2</p>
+                <p class="stat__label">Internships</p>
+              </div>
+              <div class="stat">
+                <p class="stat__num">FPGA</p>
+                <p class="stat__label">Vivado / Zynq</p>
+              </div>
+            </div>
+
+            <div class="profileCard__links">
+              <a class="link" href="#contact">Email</a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a class="link" href="#" id="linkedinLink" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+
+            <div class="profileCard__note">
+              <p>
+                Recent work: Medical Image Retrieval system using CNNs (ResNet) with similarity-based search and performance evaluation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2>About</h2>
+          <p>What I do and the kind of problems I enjoy solving.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card reveal">
+            <h3>Professional summary</h3>
+            <p>
+              I’m an engineering graduate specializing in AI/ML and VLSI systems, with a strong foundation in Python,
+              data structures, digital logic, and circuit design. I enjoy building solutions that combine analytical thinking
+              with practical implementation—especially in FPGA-based systems and real-time data workflows.
+            </p>
+            <div class="chips">
+              <span class="chip">FPGA / Verilog</span>
+              <span class="chip">Control Systems</span>
+              <span class="chip">Python</span>
+              <span class="chip">Data Visualization</span>
+              <span class="chip">VLSI Basics</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Highlights</h3>
+            <ul class="list">
+              <li>Designed a 16-bit DAC on Zynq-7000 FPGA for real-time antenna motor feedback & control.</li>
+              <li>Developed Machine learning algorithm for Image retrieval using CNNs.</li>
+              <li>Built Verilog modules and collaborated on closed-loop control integration (PID + encoder + motor drive).</li>
+              <li>Hands-on telecom systems exposure: GSM/CDMA/FTTH and fiber optic troubleshooting.</li>
+              <li>Led IEEE student branch event management and actively worked on technical projects.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head">
+          <h2>Experience</h2>
+          <p>Internships and applied engineering work.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timelineItem card reveal">
+            <div class="timelineItem__top">
+              <h3>Technical Intern — National Remote Sensing Centre (NRSC), ISRO</h3>
+              <p class="muted">Hyderabad, India • May 2025 – Jun 2025</p>
+            </div>
+            <ul class="list">
+              <li>Designed and implemented a <strong>16-bit DAC</strong> on <strong>Zynq-7000 FPGA</strong> for real-time antenna motor feedback and control.</li>
+              <li>Developed & simulated <strong>Verilog modules</strong> to convert digital position data into precise analog signals for motor speed/position control.</li>
+              <li>Collaborated on closed-loop control design integrating <strong>PID</strong>, encoder, and motor drive for accurate positioning and stability.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Zynq-7000</span>
+              <span class="chip">Verilog</span>
+              <span class="chip">Closed-loop Control</span>
+              <span class="chip">FPGA</span>
+            </div>
+          </article>
+
+          <article class="timelineItem card reveal">
+            <div class="timelineItem__top">
+              <h3>Technical Intern — Bharat Sanchar Nigam Limited (BSNL)</h3>
+              <p class="muted">Visakhapatnam, India • Sep 2024 – Oct 2024</p>
+            </div>
+            <ul class="list">
+              <li>Learned telecom systems: <strong>GSM</strong>, <strong>CDMA</strong>, <strong>FTTH</strong>, broadband, switching networks.</li>
+              <li>Hands-on fiber optics: splicing, attenuation, signal transmission, troubleshooting.</li>
+              <li>Studied LAN/WAN fundamentals, TCP/IP, and network cabling (UTP, coaxial, fiber).</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Telecom</span>
+              <span class="chip">Fiber Optics</span>
+              <span class="chip">TCP/IP</span>
+              <span class="chip">Networking</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head">
+          <h2>Projects</h2>
+          <p>Selected work with tools and outcomes.</p>
+        </div>
+
+        <div class="grid grid--3">
+
+            <article class="card projectCard">
+        <h3>Medical Image Retrieval using CNN</h3>
+        <p class="muted">Deep Learning • CNN • ResNet</p>
+        <ul class="list">
+          <li>Developed a CNN-based medical image retrieval system using ResNet.</li>
+          <li>Extracted discriminative feature embeddings from medical images.</li>
+          <li>Implemented similarity search using Cosine and Euclidean distance.</li>
+          <li>Evaluated performance using Precision@K, Recall@K, MRR, and mAP.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">CNN</span>
+          <span class="chip">ResNet</span>
+          <span class="chip">Image Retrieval</span>
+        </div>
+      </article>
+
+          <article class="card projectCard reveal">
+            <div class="projectCard__top">
+              <h3>Real-Time Data Logging & Plotting (Python)</h3>
+              <p class="muted">Python • Matplotlib • CSV • Sensors</p>
+            </div>
+            <p>
+              Built a real-time system to log sensor data and visualize live plots, using CSV/text storage and dynamic
+              Matplotlib updates.
+            </p>
+            <button class="btn btn--ghost projectBtn" type="button"
+              data-title="Real-Time Data Logging & Plotting (Python)"
+              data-body="Developed a real-time Python system to log sensor data, store it to CSV/text, and visualize it with dynamic Matplotlib plotting. Focused on reliability, smooth live refresh, and clean data handling."
+              data-tags="Python,Matplotlib,CSV,Sensors">
+              View details
+            </button>
+          </article>
+
+          <article class="card projectCard reveal">
+            <div class="projectCard__top">
+              <h3>PWM Generator on FPGA</h3>
+              <p class="muted">FPGA • HDL • Digital Logic</p>
+            </div>
+            <p>
+              Engineered a digital PWM generator demonstrating variable duty cycle control and HDL-based design.
+            </p>
+            <button class="btn btn--ghost projectBtn" type="button"
+              data-title="PWM Generator on FPGA"
+              data-body="Engineered a digital PWM generator on FPGA. Implemented a variable-duty-cycle square wave using HDL, reinforcing understanding of programmable hardware and control concepts."
+              data-tags="FPGA,Verilog,HDL,Digital Logic">
+              View details
+            </button>
+          </article>
+
+          <article class="card projectCard reveal">
+            <div class="projectCard__top">
+              <h3>7-Segment Display with 8086 + 8255 PPI</h3>
+              <p class="muted">8086 • 8255 PPI • Assembly</p>
+            </div>
+            <p>
+              Interfaced 7-segment display using Intel 8255 PPI and assembly code to display digits 0–9 with delay control.
+            </p>
+            <button class="btn btn--ghost projectBtn" type="button"
+              data-title="7-Segment Display with 8086 + 8255 PPI"
+              data-body="Designed an interface for a 7-segment display using the Intel 8255 PPI with the 8086 microprocessor. Wrote assembly to display digits 0–9 sequentially with delay timing for readability."
+              data-tags="8086,8255,PPI,Assembly">
+              View details
+            </button>
+          </article>
+
+          <article class="card projectCard reveal">
+                <h3>PWM Generator using FPGA</h3>
+                <p class="muted">FPGA • Verilog • Digital Logic</p>
+                <ul class="list">
+                <li>Designed a digital PWM generator using HDL.</li>
+                <li>Implemented variable duty-cycle square wave generation.</li>
+                <li>Reinforced concepts of timing, counters, and control systems.</li>
+                </ul>
+            <div class="chips">
+            <span class="chip">FPGA</span>
+            <span class="chip">Verilog</span>
+            <span class="chip">HDL</span>
+            </div>
+        </article>
+
+        <article class="card projectCard">
+        <h3>Energy-Aware DHCP for Green Networking</h3>
+        <p class="muted">Networking • Simulation • Energy Optimization</p>
+        <ul class="list">
+          <li>Designed an energy-efficient DHCP server model.</li>
+          <li>Used sleep–wake state transitions to reduce idle power.</li>
+          <li>Applied discrete-event simulation concepts.</li>
+          <li>Demonstrated sustainable networking principles.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Networking</span>
+          <span class="chip">Simulation</span>
+          <span class="chip">Green Computing</span>
+        </div>
+      </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head">
+          <h2>Skills</h2>
+          <p>Tools and strengths I use to ship reliable work.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card reveal">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>C</li>
+              <li>Python</li>
+              <li>Verilog</li>
+              <li>Java</li>
+              <li>UI/UX</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Technologies</h3>
+            <ul class="tags">
+              <li>MATLAB</li>
+              <li>Simulink</li>
+              <li>Multisim</li>
+              <li>Vivado</li>
+              <li>Figma</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Soft skills</h3>
+            <ul class="list">
+              <li>Communication</li>
+              <li>Adaptability</li>
+              <li>Problem-Solving</li>
+              <li>Teamwork & Collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head">
+          <h2>Education</h2>
+          <p>Academic foundation and coursework.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card reveal">
+            <h3>GITAM University</h3>
+            <p class="muted">BTech — Electronics and Communication Engineering (Jul 2022 – Present)</p>
+            <ul class="list">
+              <li><strong>GPA:</strong> 7.7/10</li>
+              <li><strong>Coursework:</strong> Circuit Theory, Analog/Digital Electronics, Signals and Systems, Electromagnetics, VLSI Design, Microprocessors and Artificial Intelligence & Machine Learning. </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Obul Reddy Public School</h3>
+            <p class="muted">Senior Secondary — Science (Jul 2020 – Apr 2022)</p>
+            <ul class="list">
+              <li><strong>GPA:</strong> 7.8</li>
+              <li><strong>Coursework:</strong> Mathematics, Physics, Chemistry</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card reveal" style="margin-top:16px;">
+          <h3>Extra-curricular</h3>
+          <ul class="list">
+            <li><strong>IEEE Student Branch:</strong> Events Department Management Lead (planning and managing events, technical/non-technical).</li>
+            <li><strong>Siri Foundation (NGO):</strong> Member.</li>
+            <li><strong>Ragasudha Dance and Music Academy:</strong> Part-time Music Tutor (2021–present).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2>Contact</h2>
+          <p>Want to collaborate or discuss an opportunity? Let’s talk.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card reveal">
+            <h3>Reach me</h3>
+            <p class="muted">Email and phone from resume. (You can edit these in the HTML.)</p>
+
+            <div class="contactList">
+              <a class="contactItem" href="mailto:alamurisowmya15@gmail.com">
+                <span class="contactIcon" aria-hidden="true">✉️</span>
+                <span>alamurisowmya15@gmail.com</span>
+              </a>
+              <a class="contactItem" href="tel:+919052021618">
+                <span class="contactIcon" aria-hidden="true">📞</span>
+                <span>+91 90520 21618</span>
+              </a>
+              <a class="contactItem" href="#" id="linkedinLink2" target="_blank" rel="noopener">
+                <span class="contactIcon" aria-hidden="true">🔗</span>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+
+            <div class="divider"></div>
+
+            <p class="muted">
+              
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3>Quick message (local)</h3>
+            <p class="muted">This form is front-end only. You can connect it to EmailJS / Formspree later.</p>
+
+            <form id="contactForm">
+              <label class="field">
+                <span>Name</span>
+                <input required name="name" type="text" placeholder="Your name" />
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input required name="email" type="email" placeholder="you@example.com" />
+              </label>
+              <label class="field">
+                <span>Message</span>
+                <textarea required name="message" rows="5" placeholder="Tell me about your project or role..."></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">Send</button>
+              <p class="formNote" id="formNote" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project details">
+      <div class="modal__backdrop" data-close="true"></div>
+      <div class="modal__panel" role="document">
+        <div class="modal__head">
+          <h3 id="modalTitle">Project</h3>
+          <button class="btn btn--ghost" type="button" id="modalClose" aria-label="Close modal">✕</button>
+        </div>
+        <p id="modalBody" class="modal__body"></p>
+        <div id="modalTags" class="chips"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted">©️ <span id="year"></span> Sowmya Sri Alamuri. Built with HTML/CSS/JS.</p>
+      <a class="link" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
